@@ -46,7 +46,7 @@ jobs:
 
           canvas = background.copy()
           x = (size[0] - portrait.width) // 2
-          y = size[1] - portrait.height
+          y = size[1] - portrait.height - 15
           canvas.alpha_composite(portrait, (x, y))
           canvas.save(output_path, format="PNG", optimize=True)
           PY
