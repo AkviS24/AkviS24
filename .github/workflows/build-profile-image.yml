@@ -47,7 +47,7 @@ jobs:
 
           canvas = background.copy()
           x = (size[0] - portrait.width) // 2
-          y = size[1] - portrait.height - 15
+          y = size[1] - portrait.height - 35
           canvas.alpha_composite(portrait, (x, y))
           canvas.save(output_path, format="PNG", optimize=True)
           PY
@@ -55,7 +55,7 @@ jobs:
       - name: Commit generated image
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/profile-image.png
           if git diff --cached --quiet; then
             echo "Profile image is already up to date."
