@@ -16,8 +16,8 @@
 
 <table>
   <tr>
-    <td width="170" valign="top">
-      <img src="./assets/profile_image.png" width="150" alt="AK CODING profile portrait" />
+    <td width="230" height="250" valign="bottom" align="center" background="https://raw.githubusercontent.com/AkviS24/AkviS24/main/assets/Dokumentenvorlage%20mit%20eigenem%20Farbdesign.png">
+      <img src="./assets/profile_image.png" width="175" alt="AK CODING profile portrait" />
     </td>
     <td valign="top">
       <h2>Hi, I'm AK 👋</h2>
