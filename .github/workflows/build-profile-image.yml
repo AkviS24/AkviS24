@@ -1,0 +1,64 @@
+name: Build profile image
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "assets/profile_image.png"
+      - "assets/Dokumentenvorlage mit eigenem Farbdesign.png"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install Pillow
+        run: python -m pip install Pillow
+
+      - name: Compose portrait and background
+        run: |
+          python - <<'PY'
+          from PIL import Image, ImageOps
+
+          size = (460, 500)
+          background_path = "assets/Dokumentenvorlage mit eigenem Farbdesign.png"
+          portrait_path = "assets/profile_image.png"
+          output_path = "assets/profile-image.png"
+
+          background = Image.open(background_path).convert("RGBA")
+          background = ImageOps.fit(background, size, method=Image.Resampling.LANCZOS)
+
+          portrait = Image.open(portrait_path).convert("RGBA")
+          portrait.thumbnail((350, 450), Image.Resampling.LANCZOS)
+
+          canvas = background.copy()
+          x = (size[0] - portrait.width) // 2
+          y = size[1] - portrait.height
+          canvas.alpha_composite(portrait, (x, y))
+          canvas.save(output_path, format="PNG", optimize=True)
+          PY
+
+      - name: Commit generated image
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile-image.png
+          if git diff --cached --quiet; then
+            echo "Profile image is already up to date."
+          else
+            git commit -m "Generate profile image composite"
+            git push
+          fi
