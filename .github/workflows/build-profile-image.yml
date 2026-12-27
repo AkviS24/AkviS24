@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "README.md"
+      - ".github/workflows/build-profile-image.yml"
       - "assets/profile_image.png"
       - "assets/Dokumentenvorlage mit eigenem Farbdesign.png"
   workflow_dispatch:
