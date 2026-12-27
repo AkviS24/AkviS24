@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="./assets/ak-coding-banner.webp" alt="AK CODING — Games, Tools, Milsim, Robotics" width="100%" />
+  <img src="./assets/ak-coding-banner.svg" alt="AK CODING — Games, Tools, Milsim, Robotics" width="100%" />
 
   <br />
 
@@ -23,7 +23,7 @@
       <h2>Hi, I'm AK 👋</h2>
       I build web applications, interactive tools and experiments that connect software with the real world.
       <br /><br />
-      My interests include fullstack development, game development, Arduino projects and low-level software tooling.
+      My interests include fullstack development, game development, Arduino projects and software tooling.
       <br /><br />
       <a href="https://ak-coding.de">Portfolio: ak-coding.de</a>
     </td>
@@ -50,15 +50,23 @@
   <tr>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/AkviS24/Arduino-Playgrounds">Arduino Playgrounds</a></h3>
-      An educational collection of Arduino playgrounds and experiments, starting with simple hardware projects.
+      An educational collection of Arduino playgrounds and experiments, currently starting with an LED blink project.
       <br /><br />
       <sub>Arduino · Electronics · Prototyping</sub>
     </td>
     <td width="50%" valign="top">
       <h3>🛠️ <a href="https://github.com/AkviS24/uboot-toolkit">U-Boot Toolkit</a></h3>
-      A Python-based toolkit for inspecting and analysing U-Boot and firmware images. Focused on understanding image structures and making analysis reproducible.
+      A Python-based toolkit for inspecting and analysing U-Boot and firmware image structures, with a focus on reproducible analysis.
       <br /><br />
       <sub>Python · Firmware Analysis · Tooling</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📋 <a href="https://github.com/AkviS24/KanMind">KanMind</a></h3>
+      A task and project management application. My repository contains the Django REST Framework backend for authentication, boards, tasks and comments.
+      <br /><br />
+      <sub>Python · Django REST Framework · API Development</sub>
     </td>
   </tr>
 </table>
