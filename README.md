@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="./assets/ak-coding-banner.svg" alt="AK CODING — Games, Tools, Milsim, Robotics" width="100%" />
+  <img src="./assets/itchio-banner-v3.png" alt="AK CODING — Games, Tools, Milsim, Robotics" width="100%" />
 
   <br />
 
@@ -82,7 +82,13 @@
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6" />
   <img alt="Git" src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" />
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-111111?style=for-the-badge&logo=cplusplus&logoColor=00599C" />
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-111111?style=for-the-badge&logo=cplusplus&logoColor=00599C" />
+</p>
+
+
+## Aktivität
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/16a34a/AkviS24" alt="GitHub Beitrags-Heatmap von AkviS24" width="100%" />
 </p>
 
 ---
