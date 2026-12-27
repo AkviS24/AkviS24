@@ -25,7 +25,7 @@
       <br /><br />
       My interests include fullstack development, game development, Arduino projects and software tooling.
       <br /><br />
-      <a href="https://ak-coding.de">Portfolio: ak-coding.de</a>
+      <a href="https://ak-coding.de">Portfolio: <b>ak-coding.de</b></a>
     </td>
   </tr>
 </table>
